@@ -47,7 +47,7 @@
 ### Dashboards and maps
 | Project | What it does |
 |---|---|
-| [Biodiversity Dashboard](dashboards/bootcamp/belly-button-challenge) | Interactive D3/Plotly dashboard ([live](https://juliocezarcarneiro.github.io/belly-button-challenge/)) |
+| [Biodiversity Dashboard](dashboards/bootcamp/belly-button-challenge) | Interactive D3/Plotly dashboard |
 | [Earthquake Map](dashboards/bootcamp/leaflet-challenge) | Leaflet map of USGS earthquake data |
 
 ### Machine learning
