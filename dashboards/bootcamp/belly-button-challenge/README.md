@@ -6,9 +6,9 @@ What bacteria live in a person's belly button, and how much does it vary from on
 
 Built an interactive dashboard in JavaScript. Pick a volunteer from the menu and three views update together:
 
-1. **Bar chart:** that person's 10 most common bacteria.
-2. **Bubble chart:** every bacteria found, sized by how often it appears.
-3. **Info panel:** the volunteer's demographic details.
+1. Bar chart: that person's 10 most common bacteria.
+2. Bubble chart: every bacteria found, sized by how often it appears.
+3. Info panel: the volunteer's demographic details.
 
 ## How to run
 
@@ -24,5 +24,5 @@ Hulcr, J. et al. (2012), A Jungle in There: Bacteria in Belly Buttons are Highly
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

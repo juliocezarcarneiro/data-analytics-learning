@@ -6,8 +6,8 @@ What is the weather like in Hawaii, and how do you share it with an app?
 
 ## What I did
 
-1. **Analyzed** a SQLite database of Hawaii weather stations with SQLAlchemy and pandas: the last 12 months of rainfall and the temperature history of the busiest station.
-2. **Built** a Flask API with routes for rainfall, stations, temperature readings, and minimum, average and maximum temperature for any date range.
+1. Analyzed a SQLite database of Hawaii weather stations with SQLAlchemy and pandas: the last 12 months of rainfall and the temperature history of the busiest station.
+2. Built a Flask API with routes for rainfall, stations, temperature readings, and minimum, average and maximum temperature for any date range.
 
 ## What I found
 
@@ -32,5 +32,5 @@ W3Schools SQL reference, Matplotlib and pandas documentation. ChatGPT was used f
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

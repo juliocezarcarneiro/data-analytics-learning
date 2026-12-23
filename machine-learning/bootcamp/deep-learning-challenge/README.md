@@ -4,9 +4,9 @@ Which funding applications to the Alphabet Soup foundation are likely to succeed
 
 ## What I did
 
-1. **Prepared** the data: dropped the ID and name columns, grouped rare application types and classifications into "Other", encoded the categories and scaled the numbers.
-2. **Built** a neural network with two hidden layers (128 and 64 neurons) and tested different layer sizes, epochs and groupings.
-3. **Compared** it with an XGBoost model tuned over 50 trials with Optuna.
+1. Prepared the data: dropped the ID and name columns, grouped rare application types and classifications into "Other", encoded the categories and scaled the numbers.
+2. Built a neural network with two hidden layers (128 and 64 neurons) and tested different layer sizes, epochs and groupings.
+3. Compared it with an XGBoost model tuned over 50 trials with Optuna.
 
 ## What I found
 
@@ -29,5 +29,5 @@ TensorFlow, scikit-learn and pandas documentation, Google Colab.
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

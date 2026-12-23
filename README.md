@@ -2,9 +2,9 @@
 
 # Analytics Training Archive
 
-**All my work from the University of Toronto Data Analytics Bootcamp, in the order I learned it: Excel, Python, SQL, ETL, web scraping, NoSQL, dashboards, big data and machine learning.**
+All my work from the University of Toronto Data Analytics Bootcamp, in the order I learned it: Excel, Python, SQL, ETL, web scraping, NoSQL, dashboards, big data and machine learning.
 
-> For finished, business focused case studies, start with my **[portfolio](https://github.com/juliocezarcarneiro)**. This repo shows the foundations behind them.
+> For finished, business focused case studies, start with my [portfolio](https://github.com/juliocezarcarneiro). This repo shows the foundations behind them.
 
 ---
 
@@ -49,5 +49,5 @@ Projects that call an API read keys from a local `api_keys.py`, which is never c
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)
