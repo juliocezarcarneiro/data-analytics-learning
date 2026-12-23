@@ -1,120 +1,39 @@
-# nosql-challenge
+# UK Food Hygiene Analysis
 
-## Overview
-This repository contains my solution for the Module 12 NoSQL Challenge, where I analyzed UK food hygiene rating data from the Food Standards Agency for the magazine "Eat Safe, Love". The project involved database setup, data cleaning, and exploratory analysis using MongoDB and Python.
+Where should a food magazine send its readers, and which places should it warn them about?
 
-## Table of Contents
-1. Overview
-2. Project Tasks
-3. Key Features
-4. Technologies Used
-5. Setup Instructions
-6. Steps to Reproduce the Project
-7. Project Structure
-8. References
+## What I did
 
-## Project Tasks
-* Part 1: Database and Jupyter Notebook Set Up
-    * Imported the establishments.json dataset into MongoDB
+1. **Loaded** the UK Food Standards Agency ratings into MongoDB (`NoSQL_setup_starter.ipynb`).
+2. **Cleaned** the data: added a new restaurant, removed Dover establishments, and fixed the number and coordinate types.
+3. **Queried** it with MongoDB and pandas (`NoSQL_analysis_starter.ipynb`).
 
-    * Created a database named uk_food with collection establishments
+## What I found
 
-    * Verified database creation and document structure
+1. **Worst hygiene:** 123 establishments have a hygiene score of 20, the worst possible.
+2. **London:** 99 establishments have a rating of 4 or higher.
+3. **Score of 0 by area:** establishments with a perfect hygiene score of 0 are spread across 55 local authorities. Thanet has the most, followed by Greenwich and Maidstone.
 
-    * Established connection using PyMongo
+## How to run
 
-* Part 2: Update the Database
-    * Added New Restaurant:
+1. Download `establishments.json` using the link in `Resources/README.md`.
+2. Import it into MongoDB:
 
-        * Inserted "Penang Flavours" (halal restaurant in Greenwich)
+```bash
+mongoimport --db uk_food --collection establishments --file Resources/establishments.json --jsonArray
+```
 
-        * Updated with correct BusinessTypeID
+3. Run the setup notebook, then the analysis notebook.
 
-    * Data Cleaning:
+## Tools
 
-        * Removed all establishments in Dover (unwanted jurisdiction)
+MongoDB, PyMongo, pandas
 
-        * Converted data types:
+## Sources
 
-            * latitude/longitude to decimal numbers
+UK Food Standards Agency ratings data provided by the bootcamp. ChatGPT was used for project guidance.
 
-            * RatingValue to integers
+## Contact
 
-* Part 3: Exploratory Analysis
-    * Performed analysis to answer key questions:
-
-        * Establishments with hygiene score = 20 (worst hygiene)
-
-        * Highly-rated London establishments
-
-        * Top-rated establishments near Penang Flavours
-
-        * Local Authorities with most establishments scoring 0 hygiene
-
-## Key Features
-* MongoDB Aggregation Pipelines
-
-* Geospatial Queries
-
-* Data Type Conversion
-
-* Regex Filtering
-
-* Pandas Integration
-
-## Technologies Used
-MongoDB (noSQL Database): store and query the dataset
-
-Python: programming language
-
-PyMongo: database connection
-
-Pandas: data manipulation and analysis
-
-pprint (Pretty Print): JSON autputs for better readability
-
-Jupyter Notebook: environment for the projects's development
-
-## Setup Instructions
-* Clone this repository: git clone https://github.com//nosql-challenge.git
-
-* Ensure you have MongoDB installed and running
-
-* Import the dataset: mongoimport --db uk_food --collection establishments --file Resources/establishments.json --jsonArray
-
-## Steps to Reproduce the Project
-* Run the Jupyter notebooks in order:
-
-    * NoSQL_setup_starter.ipynb (Database Setup)
-
-    * noSQL_analysis_starter.ipynb (Analysis)
-
-## Project Structure
-
-## Project Structure
-The repository is organized as follows:
-
-## /noSQL-challenge
-
-- **LICENSE.txt**
-- **README.md**
-- **NoSQL_setup_starter.ipynb**
-- **NoSQL_analysis_starter.ipynb**
-
-- **/Resources**:
-  - **establishments.json**
-
-## References
-* PyMongo: MongoDB, PyMongo Documentation. Retrieved from https://pymongo.readthedocs.io/en/stable/
-
-* Pandas: Powerful data structures for data analysis. Retrieved from https://pandas.pydata.org/docs/
-
-* pprint: Data pretty printer. Retrieved from https://docs.python.org/3/library/pprint.html
-
-* MongoDB: Aggregation Pipelines. Retrieved from https://www.mongodb.com/docs/manual/core/aggregation-pipeline/
-
-* MongoDB: Geospatial Queries in MongoDB. Retrieved from https://www.mongodb.com/docs/manual/geospatial-queries/
-
-* ChatGPT: Assisted with project guidance
-
-* Python: Python Software Foundation. Retrieved from https://docs.python.org/3/
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

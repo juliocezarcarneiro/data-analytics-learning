@@ -1,40 +1,27 @@
-# matplotlib-challenge
+# Clinical Trial Drug Analysis
 
-# Tumor Treatment Analysis
-This project analyzes a dataset from a pharmaceutical study on different drug regimens used to treat tumors in mice. The analysis includes statistical summaries, visualizations, and correlation studies to understand the effects of various treatments on tumor size.
+Which drug regimen shrinks tumours in mice the most, and how consistent is it?
 
-# Dataset
-The dataset includes 2 files where merged presents the following columns:
-* Mouse ID;
-* Drug Regimen;
-* Sex;
-* Age Months;
-* Weight;
-* Time Point;
-* Tumor Volumn;
-* Metastatic Sites.
+## What I did
 
-# Technogies Used
-* Python (Pandas, Matplotlib, Scipy, Numpy)
-* Jupyter Notebook;
-* GitHub for submition.
+Merged the study and mouse records for 249 mice, removed a duplicated mouse, built summary statistics for each of 10 regimens, checked four regimens for outliers, and tested the link between mouse weight and tumour size. Everything is in `pymaceuticals_starter.ipynb`.
 
-# Results Analysis
-Included with the Jupyter Notebook Analysis.
-  
-# Future Improvements
-Explore more advanced statistical techniques.
+## What I found
 
-# Author
-Julio Carneiro
-Assigment Project for the Bootcamp Data Analystics UofT.
+1. **Best results:** Ramicane (40.22) and Capomulin (40.68) had the smallest average tumour volume, and the lowest spread, so they were also the most consistent.
+2. **Least predictable:** Ketapril and Naftisol had the widest spread (standard deviation 8.28 and 8.13).
+3. **Weight matters:** for Capomulin, heavier mice had larger tumours, with a correlation of 0.88.
+4. **Outliers:** only one, mouse c326 on Infubinol.
 
-# References
+## Tools
 
-W3Schools. (n.d.). Matplotlib Scatter Plot. Retrieved from https://www.w3schools.com/python/matplotlib_scatter.asp
+Python, pandas, Matplotlib, SciPy
 
-GeeksforGeeks. (n.d.). Bar Plot in Matplotlib. Retrieved from https://www.geeksforgeeks.org/bar-plot-in-matplotlib/
+## Sources
 
-AskPython. (n.d.). Mean and Standard Deviation in Python. Retrieved from https://www.askpython.com/python/examples/mean-and-standard-deviation-python
+W3Schools and GeeksforGeeks Matplotlib guides, AskPython on mean and standard deviation. ChatGPT was used for coding help.
 
-OpenAI. (2025). ChatGPT: AI-powered assistance for coding and data analysis.
+## Contact
+
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

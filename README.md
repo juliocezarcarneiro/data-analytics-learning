@@ -35,7 +35,7 @@
 |---|---|---|
 | [E-Commerce Customer Analytics](projects-in-progress/e-commerce-conversion-analytics) | Customer segments and products bought together in 500k+ retail transactions (RFM, market basket) | In progress |
 | [Automated Sales Reporting](projects-in-progress/automated-sales-reporting-system) | A daily sales briefing that builds itself as HTML, PDF and email | About 40% done |
-| [Employee Attrition Analysis](projects-in-progress/employee-attrition-analysis) | What drives employees to leave | In progress |
+| [Employee Attrition Analysis](projects-in-progress/employee-attrition-analysis) | What drives employees to leave | Planned |
 
 ## How to run a project
 

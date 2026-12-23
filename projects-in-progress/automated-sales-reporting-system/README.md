@@ -1,44 +1,25 @@
-# Automated Sales Performance Reporting System 🚀
-<img src="https://geps.dev/progress/40" alt="40% Complete" width="100"/>
+# Automated Sales Reporting
 
-**A Python-based ETL pipeline for daily sales performance monitoring with automated alerts.**
+Can a daily sales briefing build and send itself, with alerts when a region or product falls behind?
 
----
+**Status:** in progress, about 40% done.
 
-## 📌 Overview
-This system automates daily sales performance tracking with:
-- **Daily performance briefings** (HTML/PDF/Email)
-- **Real-time alerts** for underperforming regions/products
-- **Data validation** to ensure reporting accuracy
+## What's built so far
 
----
+1. **Data exploration:** `data-exploration.ipynb`, on the sample data in `data/`.
+2. **Data checks and alerts:** `Utils/data_validation.ipynb` and `Utils/alerting.ipynb`.
+3. **Scheduling:** an Airflow workflow in `dags/operational_monitoring_dag.ipynb`.
+4. **Report:** a first daily report, `reports/daily_report.html`, and a dashboard draft in `dashboard/app.ipynb`.
 
-## 🛠️ Technologies Used
-| Category       | Technologies                          |
-|----------------|---------------------------------------|
-| **Core**       | Python (Pandas, SQLAlchemy)           |
-| **Database**   | SQLite (PostgreSQL-ready)             |
-| **Orchestration** | Apache Airflow                      |
-| **Reporting**  | HTML, CSS, Jinja2                     |
-| **Alerting**   | Slack/Email (SMTP) integration        |
+## Still to do
 
----
+Daily runs on a schedule, PDF and email delivery, and Slack alerts.
 
-## ✨ Key Features
-| Feature                      | Description                                  |
-|------------------------------|---------------------------------------------|
-| **Automated ETL**            | Daily data pulls from multiple sources      |
-| **Smart Alerts**             | Threshold-based notifications (Slack/Email) |
-| **Data Quality Checks**      | Null detection, outlier flagging            |
-| **Parameterized Reports**    | Region/team/department-level filtering      |
-| **Self-healing Pipeline**    | Auto-retry for failed tasks                 |
+## Tools
 
----
+Python, pandas, SQLAlchemy, SQLite, Airflow, Jinja2
 
-## 🚀 Installation & Setup
+## Contact
 
-### Prerequisites
-- Python
-- Airflow
-- SQLite/PostgreSQL
-
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

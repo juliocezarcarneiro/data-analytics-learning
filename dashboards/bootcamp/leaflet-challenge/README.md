@@ -1,64 +1,29 @@
-# leaflet-challenge: Visualizing USGS Earthquake Data
+# Earthquake Map
 
-## Overview
-This project involves creating an interactive map to visualize earthquake data provided by the United States Geological Survey (USGS).
+Where did the earth shake this past week, and how hard?
 
-## Table of Contents
-1. Overview
-2. Technologies Used
-3. Features
-4. Setup Instructions
-5. Steps to Reproduce the Project
-6. Project Structure
-7. References
+## What I did
 
-### Technologies Used
-- **Leaflet.js**: For creating the interactive map.
-- **D3.js**: For fetching and parsing GeoJSON data.
-- **HTML/CSS**: For structuring and styling the visualization.
+Built a Leaflet map that loads the USGS feed of all earthquakes from the past seven days every time it opens.
 
-### Features
-- **Interactive Map**: Displays earthquake data from the USGS.
-- **Data Markers**: Size corresponds to earthquake magnitude and color represents earthquake depth.
-- **Popups**: Click on any marker to view additional details about the earthquake.
-- **Legend**: Provides context for the color scale used to represent earthquake depth.
+1. **Marker size** shows the magnitude.
+2. **Marker colour** shows the depth, explained in the legend.
+3. **Pop ups** give the place, magnitude and depth of each quake.
+4. **Two base maps:** OpenStreetMap and Humanitarian.
 
-## Setup Instructions
+## How to run
 
-1. Clone this repository to your local machine: git clone https://github.com/juliocezarcarneiro/data-analytics-learning.git (this project is in dashboards/bootcamp/leaflet-challenge)
+Open `Leaflet-Part-1/index.html` in a browser. The map pulls fresh data on load.
 
-## Steps to Reproduce the Project
-1. Open `Leaflet-Part-1/index.html` in a browser
-2. The map automatically loads the latest USGS data
-3. Interact with the map:
-   - Click markers for details
-   - Navigate between OpenStreetMap and Humanitarian (HOT)
-   - Use the legend to interpret depth colors
+## Tools
 
-## Project Structure
-The repository is organized as follows:
+JavaScript, Leaflet, D3
 
-## /leaflet-challenge
+## Sources
 
-- **LICENSE.txt**
-- **README.md**
+USGS earthquake GeoJSON feed, Leaflet and D3 documentation, OpenStreetMap. ChatGPT was used for brainstorming and coding help.
 
-- **/Leaflet-Part-1**
-  - **index.html**
-  - **/static**
-    - **/css**
-        - **style.css**
-    - **/js**
-        - **logic.js**
+## Contact
 
-## References
-
-* Data Source: [USGS GeoJSON Feed](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php).
-
-* ChatGPT: for brainstorming, clarification and coding assistance.
-
-* Leaflet.js: open-source JavaScript library for interactive maps. https://leafletjs.com/.
-
-* D3.js: https://d3js.org/.
-
-* OpenStreetMap: OpenStreetMap. https://www.openstreetmap.org/.
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

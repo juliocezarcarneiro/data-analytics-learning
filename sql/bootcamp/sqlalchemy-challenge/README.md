@@ -1,99 +1,36 @@
-# sqlalchemy-challenge UofT Bootcamp
+# Hawaii Climate API
 
-![alt text](image.png)
+What is the weather like in Hawaii, and how do you share it with an app?
 
-## Project Overview
-This project utilizes SQLAlchemy to analyze climate data from a SQLite database. The goal is to extract meaningful insights from weather station data and create a Flask API to serve climate-related queries.
+![Hawaii climate analysis](image.png)
 
-## Table of Contents
-1. Project Overview
-2. Technologies Used
-3. Setup Instructions
-4. Database Tables
-5. Data Analysis
-6. Folder Structure
-7. References
+## What I did
 
-## Technologies Used
-* Python
-* SQLAlchemy
-* SQLite
-* Flask
-* Pandas
-* Matplotlib
-* Jupyter Notebook
+1. **Analyzed** a SQLite database of Hawaii weather stations with SQLAlchemy and pandas: the last 12 months of rainfall and the temperature history of the busiest station.
+2. **Built** a Flask API with routes for rainfall, stations, temperature readings, and minimum, average and maximum temperature for any date range.
 
-## Setup Instructions
+## What I found
 
-* Clone this repository: git clone https://github.com/yourusername/sqlalchemy-challenge.git
+The busiest station, USC00519281, recorded temperatures between 54°F and 85°F, with an average of 71.7°F.
 
-* Navigate to the project directory: cd sqlalchemy-challenge
+## How to run
 
-* Install dependencies
+```bash
+cd SurfsUp
+python app.py
+```
 
-* Launch Jupyter Notebook for data exploration: jupyter notebook
+Then open the address Flask prints to see the list of routes. The analysis is in `SurfsUp/climate_starter.ipynb`.
 
-* Open the Terminal and run the Flask API: python app.py
+## Tools
 
-* Access the .HTML page and navigate trough the Climate API
+Python, SQLAlchemy, SQLite, Flask, pandas, Matplotlib
 
-## Database Tables
+## Sources
 
-The database consists of two main tables:
+W3Schools SQL reference, Matplotlib and pandas documentation. ChatGPT was used for SQL help.
 
-Measurement: Contains climate data such as temperature and precipitation.
+## Contact
 
-* id: Primary key
-
-* station: Weather station ID
-
-* date: Recorded date
-
-* prcp: Precipitation value
-
-* tobs: Temperature observations
-
-Station: Contains information about weather stations.
-
-* id: Primary key
-
-* station: Unique station ID
-
-* name: Station name
-
-* latitude, longitude: Geographical coordinates
-
-* elevation: Elevation level
-
-## Data Analysis
-
-The analysis focuses on:
-
-* Precipitation trends over the past year
-
-* Temperature observations from the most active weather stations
-
-* Calculating temperature statistics (min, max, avg) for a given date range
-
-## Folder Structure
-
-## /project-root
-
-- **image.png**
-- **LICENSE.txt**
-- **README.md**
-
-- **/SurfsUp**:
-  - **app.py**
-  - **climate_starter.ipynb**
-  - **hawaii.sqlite**
-  - **/resources**:
-      - **hawaii_measurements.csv**
-      - **hawaii_stations.csv**
- 
-## References
-
-* W3Schools. (n.d.). SQL Quick Reference. Retrieved from https://www.w3schools.com/sql/sql_quickref.asp
-* Matplotlib Developers. (n.d.). Matplotlib Documentation. Retrieved from https://matplotlib.org/stable/contents.html
-* Pandas Developers. (n.d.). Pandas Documentation. Retrieved from https://pandas.pydata.org/docs/index.html
-* ChatGPT: AI-powered assistant for SQL queries and troubleshooting
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

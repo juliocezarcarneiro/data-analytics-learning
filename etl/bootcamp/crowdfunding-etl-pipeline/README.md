@@ -1,125 +1,29 @@
-Project 2 - Bootcamp UofT and edX
+# Crowdfunding ETL Pipeline
 
-## Crowdfunding ETL Project
+How do you turn two messy Excel files into a database you can trust?
 
-## Project Overview
-This project focuses on building an ETL (Extract, Transform, Load) pipeline using Python, Pandas, and PostgreSQL. The goal is to extract data from Excel files, transform it into structured DataFrames, and load 
-it into a PostgreSQL database. The project demonstrates skills in data extraction, cleaning, transformation, and database management.
+## What I did
 
-## Table of Contents
-1. Project Overview
-2. Technologies Used
-3. Setup Instructions
-4. Steps to Reproduce the Project
-5. Project Structure
-6. References
+1. **Extracted** campaign and contact data from `Resources/crowdfunding.xlsx` and `Resources/contacts.xlsx` with pandas.
+2. **Transformed** it into four clean tables: category, subcategory, campaign and contacts. That meant splitting columns, fixing data types, creating IDs and splitting full names into first and last names.
+3. **Designed** the database in QuickDBD and wrote the schema in `crowdfunding_db_schema.sql`, with primary and foreign keys.
+4. **Loaded** the four CSV files into PostgreSQL and checked every table with SELECT queries.
 
-## Technologies Used
-Python: For data extraction and transformation.
+## How to run
 
-Pandas: For cleaning and processing the data.
+1. Run `ETL_Mini_Project_JCarneiro.ipynb` to create the four CSV files in `Resources/`.
+2. Create a database called `crowdfunding_db` and run `crowdfunding_db_schema.sql`.
+3. Import the CSV files in this order: category, subcategory, contacts, campaign.
 
-PostgreSQL: For database management and tables creation.
+## Tools
 
-QuickDBD: For designing the Entity-Relationship Diagram (ERD).
+Python, pandas, PostgreSQL, pgAdmin, QuickDBD
 
-pgAdmin 4: For PostgreSQL database operations and CSV imports.
+## Sources
 
-## Setup Instructions
+QuickDBD, PostgreSQL and pandas documentation, W3Schools on Python string methods. ChatGPT was used for project guidance.
 
-* Clone the repository: git clone https://github.com/juliocezarcarneiro/data-analytics-learning.git (this project is in etl/bootcamp/crowdfunding-etl-pipeline)
+## Contact
 
-* Open the Jupyter notebook and run the cells to generate the CSV files.
-
-* Execute the SQL script (crowdfunding_db_schema.sql) in PostgreSQL to create the database schema.
-
-* Import the generated CSV files into PostgreSQL using pgAdmin 4.
-
-* Use SQL SELECT statements to confirm the data is correctly loaded into each table.
-
-## Steps to Reproduce the Project
-1. Extract and Transform Data
-    * Category and Subcategory DataFrames:
-
-        * Extract unique categories and subcategories from crowdfunding.xlsx.
-
-        * Generate category_id and subcategory_id columns.
-
-        * Export as category.csv and subcategory.csv.
-
-    * Campaign DataFrame:
-
-        * Extract relevant columns from crowdfunding.xlsx.
-
-        * Rename columns, convert data types, and split category & sub-category.
-
-        * Map category_id and subcategory_id from the category and subcategory DataFrames.
-
-        * Export as campaign.csv.
-
-    * Contacts DataFrame:
-
-        * Extract data from contacts.xlsx using Python dictionary methods or regex.
-
-        * Split the name column into first_name and last_name.
-
-        * Export as contacts.csv.
-
-2. Design the Database
-    * Use QuickDBD to create an ERD for the four tables:
-
-        * category
-
-        * subcategory
-
-        * contacts
-
-        * campaign
-
-    * Define primary keys, foreign keys, and relationships.
-
-3. Create the Database Schema
-    * Write a SQL script (crowdfunding_db_schema.sql) to create the tables in PostgreSQL.
-
-        * Include data types, primary keys, foreign keys, and constraints.
-
-4. Load Data into PostgreSQL
-    * Create a new PostgreSQL database named crowdfunding_db.
-
-    * Run the crowdfunding_db_schema.sql script to create the tables.
-
-    * Import the CSV files into their respective tables using pgAdmin 4 or the COPY command.
-
-5. Verify the Data
-    * Run SELECT statements to verify the data in each table.
-
-## Project Structure
-The repository is organized as follows:
-
-## /Crowdfunding_ETL
-
-- **ETL_Mini_Project_JCarneiro.ipynb**
-- **LICENSE.txt**
-- **README.md**
-- **crowdfunding_db_schema.sql**
-- **quick-database-backup.rtf**
-
-- **/Resources**:
-  - **campaign.csv**
-  - **category.csv**
-  - **subcategory.csv**
-  - **contacts.csv**
-  - **contacts.xlsx**
-  - **crowdfunding.xlsx**
-
-## References
-* QuickDBD Documentation: Used for designing and visualizing the Entity-Relationship Diagram (ERD) of the project database.
-
-* PostgreSQL Documentation: Referenced for database setup, table creation, constraints, and SQL queries.
-
-* Pandas Documentation: Used for data extraction, cleaning, and transformation during the ETL process.
-
-* ChatGPT: Assisted with project guidance.
-
-* https://www.w3schools.com/python/ref_string_strip.asp: Python String strip() Method.
-
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)

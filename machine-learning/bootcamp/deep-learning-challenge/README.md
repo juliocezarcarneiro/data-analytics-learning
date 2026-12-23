@@ -1,136 +1,33 @@
-# 🤖 Alphabet Soup: Neural Network vs. XGBoost for Donation Success Prediction
+# Nonprofit Funding Success Predictor
 
-## 📌 Project Overview
+Which funding applications to the Alphabet Soup foundation are likely to succeed?
 
-The goal of this project is to build a deep learning model to predict whether charitable donation applications submitted to Alphabet Soup will be successful. Using historical application data, we frame this as a **binary classification** problem (`IS_SUCCESSFUL = 1` or `0`) and benchmark our model against a **75% accuracy target**.
+## What I did
 
-Additionally, we compare the neural network's performance to a tuned **XGBoost model**, to determine which approach is more effective for this problem.
+1. **Prepared** the data: dropped the ID and name columns, grouped rare application types and classifications into "Other", encoded the categories and scaled the numbers.
+2. **Built** a neural network with two hidden layers (128 and 64 neurons) and tested different layer sizes, epochs and groupings.
+3. **Compared** it with an XGBoost model tuned over 50 trials with Optuna.
 
----
+## What I found
 
-## 🧠 Neural Network Model Report
+| Model | Accuracy |
+|---|---:|
+| Neural network | about 73% |
+| XGBoost | 75.02% |
 
-### 🔄 Data Preprocessing
+The neural network fell short of the 75% target. XGBoost reached it, with a ROC AUC of 0.82, and it's also easier to explain, so it's the one I'd use.
 
-- **Target Variable**:  
-  - `IS_SUCCESSFUL`
+The notebooks are `AlphabetSoupCharity.ipynb` and `AlphabetSoupCharity_Optimization.ipynb`. The trained network is saved as `AlphabetSoupCharity.h5`.
 
-- **Feature Variables**:  
-  - All other columns in the cleaned dataset after encoding categorical features with `pd.get_dummies`.
+## Tools
 
-- **Removed Variables**:
-  - `EIN`, `NAME`: dropped as identifiers with no predictive value.
-  - Rare values in `CLASSIFICATION` and `APPLICATION_TYPE` were grouped under `"Other"` to reduce dimensionality and noise.
+Python, TensorFlow, Keras, scikit-learn, XGBoost, Optuna
 
----
+## Sources
 
-### 🛠️ Model Architecture & Training
+TensorFlow, scikit-learn and pandas documentation, Google Colab.
 
-- **Input Layer**:
-  - Based on the number of features after scaling.
+## Contact
 
-- **Hidden Layers**:
-  - Layer 1: 128 neurons, ReLU
-  - Layer 2: 64 neurons, ReLU
-
-- **Output Layer**:
-  - 1 neuron, Sigmoid activation (for binary classification)
-
-- **Compilation**:
-  - Loss Function: `binary_crossentropy`
-  - Optimizer: `adam`
-  - Metric: `accuracy`
-
-- **Preprocessing**:
-  - Numeric features scaled with `StandardScaler`
-  - Categorical features encoded with `pd.get_dummies`
-
----
-
-### 📉 Neural Network Performance
-
-- **Accuracy**: `73.05%`
-- **Loss**: `0.5713`
-
-#### ⚙️ Optimization Steps
-
-- Experimented with different:
-  - Hidden layer sizes and neuron counts
-  - Epochs and batch sizes
-  - Feature groupings for rare classes
-- Scaled inputs for better training stability
-
-⛔ **Conclusion**: Despite tuning, the neural network fell short of the 75% accuracy benchmark.
-
----
-
-## 🔁 XGBoost Benchmark (with Optuna Tuning)
-
-- **Optimization**:
-  - Used `Optuna` with 50 trials to fine-tune:
-    - `n_estimators`, `learning_rate`, `max_depth`, `subsample`, `colsample_bytree`, `reg_alpha`, `reg_lambda`
-
-- **Final Evaluation**:
-  - Accuracy: `75.02%`
-  - ROC AUC: `0.8155`
-
-- **Classification Report**:
-  - Precision, recall, and F1-scores exceeded those of the neural network.
-
----
-
-## 🧾 Summary & Recommendation
-
-The neural network performed reasonably well, achieving **73.05% accuracy**, but did not meet the benchmark. The **XGBoost model**, optimized with Optuna, reached **75.02% accuracy** and demonstrated better performance overall.
-
-### ✅ Recommendation:
-For this binary classification task:
-- Use **XGBoost** due to:
-  - Higher accuracy
-  - Better handling of categorical and imbalanced features
-  - Easier interpretability and feature importance extraction
-
----
-
-## 💻 Technologies Used
-
-- Python
-- TensorFlow / Keras
-- Scikit-learn
-- XGBoost
-- Optuna (for hyperparameter tuning)
-- Pandas, NumPy, Matplotlib
-
----
-
-## 💻 Technical References
-
-* TensorFlow Documentation (2023). Keras API reference.
-https://www.tensorflow.org/api_docs/python/tf/keras
-
-* Scikit-learn Developers (2023). Scikit-learn documentation.
-https://scikit-learn.org/stable/documentation.html
-
-* Pandas Development Team (2023). Pandas documentation.
-https://pandas.pydata.org/docs/
-
-* Google Colab (2023). Official documentation.
-https://colab.research.google.com/
-
-* Google AI (2023). Gemini API documentation.
-https://ai.google.dev/
-
-* NumPy Documentation (2023). NumPy user guide.
-https://numpy.org/doc/
-
-* Python Documentation (2023). Official Python docs.
-https://docs.python.org/3/
-
-* GitHub Documentation (2023). Version control platform.
-https://docs.github.com/
-
-* Jupyter Documentation (2023). Notebook environment docs.
-https://docs.jupyter.org/
-
-
-
+**Julio Carneiro** · Data Analyst · Toronto, ON
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)
