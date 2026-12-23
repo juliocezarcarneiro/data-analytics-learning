@@ -1,5 +1,3 @@
-![Analytics Training Archive](assets/banner.svg)
-
 # Analytics Training Archive
 
 All my work from the University of Toronto Data Analytics Bootcamp, in the order I learned it: Excel, Python, SQL, ETL, web scraping, NoSQL, dashboards, big data and machine learning.
