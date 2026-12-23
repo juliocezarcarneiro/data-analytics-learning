@@ -113,13 +113,13 @@ The repository is organized as follows:
   - **crowdfunding.xlsx**
 
 ## References
-* QuickDBD Documentation – Used for designing and visualizing the Entity-Relationship Diagram (ERD) of the project database.
+* QuickDBD Documentation: Used for designing and visualizing the Entity-Relationship Diagram (ERD) of the project database.
 
-* PostgreSQL Documentation – Referenced for database setup, table creation, constraints, and SQL queries.
+* PostgreSQL Documentation: Referenced for database setup, table creation, constraints, and SQL queries.
 
-* Pandas Documentation – Used for data extraction, cleaning, and transformation during the ETL process.
+* Pandas Documentation: Used for data extraction, cleaning, and transformation during the ETL process.
 
-* ChatGPT – Assisted with project guidance.
+* ChatGPT: Assisted with project guidance.
 
 * https://www.w3schools.com/python/ref_string_strip.asp: Python String strip() Method.
 

@@ -115,6 +115,6 @@ The repository is organized as follows:
 
 * MongoDB: Geospatial Queries in MongoDB. Retrieved from https://www.mongodb.com/docs/manual/geospatial-queries/
 
-* ChatGPT – Assisted with project guidance
+* ChatGPT: Assisted with project guidance
 
 * Python: Python Software Foundation. Retrieved from https://docs.python.org/3/

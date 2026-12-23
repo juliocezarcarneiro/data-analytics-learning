@@ -96,4 +96,4 @@ The analysis focuses on:
 * W3Schools. (n.d.). SQL Quick Reference. Retrieved from https://www.w3schools.com/sql/sql_quickref.asp
 * Matplotlib Developers. (n.d.). Matplotlib Documentation. Retrieved from https://matplotlib.org/stable/contents.html
 * Pandas Developers. (n.d.). Pandas Documentation. Retrieved from https://pandas.pydata.org/docs/index.html
-* ChatGPT – AI-powered assistant for SQL queries and troubleshooting
+* ChatGPT: AI-powered assistant for SQL queries and troubleshooting

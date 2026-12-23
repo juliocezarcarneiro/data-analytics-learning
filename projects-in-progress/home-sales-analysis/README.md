@@ -12,11 +12,11 @@ This project uses PySpark and SparkSQL to analyze home sales data, focusing on v
 
 ## 📄 File Structure
 
-* Home_Sales.ipynb – Main notebook with PySpark analysis
+* Home_Sales.ipynb: Main notebook with PySpark analysis
 
-* home_sales_revised.csv – Dataset (loaded from AWS S3)
+* home_sales_revised.csv: Dataset (loaded from AWS S3)
 
-* README.md – Project overview
+* README.md: Project overview
 
 ## 📊 Objectives
 

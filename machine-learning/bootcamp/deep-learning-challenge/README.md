@@ -19,7 +19,7 @@ Additionally, we compare the neural network's performance to a tuned **XGBoost m
   - All other columns in the cleaned dataset after encoding categorical features with `pd.get_dummies`.
 
 - **Removed Variables**:
-  - `EIN`, `NAME` — dropped as identifiers with no predictive value.
+  - `EIN`, `NAME`: dropped as identifiers with no predictive value.
   - Rare values in `CLASSIFICATION` and `APPLICATION_TYPE` were grouped under `"Other"` to reduce dimensionality and noise.
 
 ---

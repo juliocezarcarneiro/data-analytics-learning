@@ -37,4 +37,4 @@ GeeksforGeeks. (n.d.). Bar Plot in Matplotlib. Retrieved from https://www.geeksf
 
 AskPython. (n.d.). Mean and Standard Deviation in Python. Retrieved from https://www.askpython.com/python/examples/mean-and-standard-deviation-python
 
-OpenAI. (2025). ChatGPT – AI-powered assistance for coding and data analysis.
+OpenAI. (2025). ChatGPT: AI-powered assistance for coding and data analysis.
