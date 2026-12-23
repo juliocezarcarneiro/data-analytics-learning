@@ -28,6 +28,8 @@ Who won the election, and by how much?
 
 ## How to run
 
+PyPoll needs `election_data.csv`. The download link is in `PyPoll/Resources/README.md`.
+
 ```bash
 python PyBank/main.py
 python PyPoll/main.py

@@ -15,3 +15,10 @@ venv/
 api_keys.py
 config.py
 secrets.json
+
+# Large data files, download links are in each data folder README
+projects-in-progress/e-commerce-conversion-analytics/data/online-retail*.csv
+projects-in-progress/e-commerce-conversion-analytics/data/online-retail.xlsx
+nosql/bootcamp/nosql-challenge/Resources/establishments.json
+sql/bootcamp/employee-database-analysis/EmployeeSQL/data/employees.csv
+python/bootcamp/python-challenge/PyPoll/Resources/election_data.csv
