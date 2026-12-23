@@ -25,7 +25,7 @@ This project involves creating an interactive map to visualize earthquake data p
 
 ## Setup Instructions
 
-1. Clone this repository to your local machine: git clone https://github.com/your-username/leaflet-challenge.git
+1. Clone this repository to your local machine: git clone https://github.com/juliocezarcarneiro/data-analytics-learning.git (this project is in dashboards/bootcamp/leaflet-challenge)
 
 ## Steps to Reproduce the Project
 1. Open `Leaflet-Part-1/index.html` in a browser

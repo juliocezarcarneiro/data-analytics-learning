@@ -27,7 +27,7 @@ pgAdmin 4: For PostgreSQL database operations and CSV imports.
 
 ## Setup Instructions
 
-* Clone the repository: git clone https://github.com/<your-username>/Crowdfunding_ETL.git
+* Clone the repository: git clone https://github.com/juliocezarcarneiro/data-analytics-learning.git (this project is in etl/bootcamp/crowdfunding-etl-pipeline)
 
 * Open the Jupyter notebook and run the cells to generate the CSV files.
 

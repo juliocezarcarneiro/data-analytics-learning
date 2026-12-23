@@ -1,2 +1,7 @@
-# data-analytics-learning
-Collection of data analytics learning projects, exercises, and exploratory work (SQL, Python, ETL, dashboards)
+# ETL bootcamp projects
+
+| Project | What it answers | Tools |
+|---|---|---|
+| [Crowdfunding ETL Pipeline](crowdfunding-etl-pipeline) | Moves crowdfunding data from Excel into a clean PostgreSQL database | pandas, PostgreSQL |
+
+[Back to all projects](../../README.md)

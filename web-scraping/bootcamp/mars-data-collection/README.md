@@ -25,9 +25,9 @@ This project involves web scraping and data analysus of Mars. The goal is to ext
 
 ## Setup Instructions
 
-* Clone this repository: git clone https://github.com/YOUR-USERNAME/data-collection-challenge.git
+* Clone this repository: git clone https://github.com/juliocezarcarneiro/data-analytics-learning.git
 
-* Navigate to the project directory: cd data-collection-challenge
+* Navigate to the project directory: cd data-analytics-learning/web-scraping/bootcamp/mars-data-collection
 
 * Install dependencies
 
