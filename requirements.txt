@@ -1,0 +1,27 @@
+# Everything the notebooks in this repo use.
+#   pip install -r requirements.txt
+jupyter
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scipy
+plotly
+hvplot
+geoviews
+scikit-learn
+mlxtend
+requests
+beautifulsoup4
+splinter
+citipy
+SQLAlchemy
+Flask
+pymongo
+streamlit
+
+# Large, needed by one project each. Remove the # to install.
+# pyspark findspark            Home Sales
+# tensorflow xgboost optuna category_encoders imbalanced-learn    Nonprofit Funding
+# apache-airflow               Automated Sales Reporting

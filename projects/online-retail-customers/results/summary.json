@@ -1,0 +1,25 @@
+{
+  "sales": 9821025,
+  "sales_known_customers": 8311431,
+  "customers": 4324,
+  "orders": 18276,
+  "products": 3786,
+  "one_order": 0.34736355226641996,
+  "top_10_percent_share": 0.5999370495919498,
+  "largest_customer_share": 0.033537185784133935,
+  "new_customers_march_to_june": 1116,
+  "back_within_90_days": 0.40232974910394265,
+  "back_within_180_days": 0.6057347670250897,
+  "reach_next_order": {
+    "1": 0.65263644773358,
+    "2": 0.7048192771084337,
+    "3": 0.7486173956762192,
+    "4": 0.7313633310946944,
+    "5": 0.7878787878787878
+  },
+  "test": {
+    "orders": 3729,
+    "pairs": 0.14320193081255028,
+    "best_sellers": 0.017162778224725127
+  }
+}

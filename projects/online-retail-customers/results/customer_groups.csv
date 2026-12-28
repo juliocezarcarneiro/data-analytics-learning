@@ -1,0 +1,7 @@
+Group,Customers,Revenue,Median_Spend,Median_Days_Since,Customer_Share,Revenue_Share
+Regular,1020,5933928.37,2665.09,15.0,0.2359,0.7139
+Building the habit,1211,1254734.88,758.29,29.0,0.2801,0.151
+"Came back, then stopped",522,432851.82,611.97,165.0,0.1207,0.0521
+"One order, long ago",857,289264.24,232.03,247.0,0.1982,0.0348
+"New, one order",645,251591.15,288.14,46.0,0.1492,0.0303
+"Regular, gone quiet",69,149060.97,1607.06,128.0,0.016,0.0179

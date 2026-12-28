@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What sells together · Julio Carneiro</title>
+<meta name="description" content="Pick a product from a UK gift shop and see what its customers buy with it, from a year of real orders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+.pick { margin: 40px 0 0; }
+.pick label { display: block; font-weight: 600; margin-bottom: 8px; }
+.pick input { width: 100%; font: inherit; font-size: 17px; padding: 13px 14px; border: 1px solid #cfd4da; border-radius: 8px; background: #fff; color: inherit; }
+.pick input:focus { outline: 2px solid #1F4E79; outline-offset: 1px; }
+.found { list-style: none; margin: 6px 0 0; padding: 0; border: 1px solid #e3e6ea; border-radius: 8px; overflow: hidden; }
+.found:empty { display: none; }
+.found button { display: flex; justify-content: space-between; gap: 16px; width: 100%; padding: 11px 14px; border: 0; background: #fff; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.found li + li button { border-top: 1px solid #eef0f2; }
+.found button:hover, .found button:focus-visible { background: #f5f7f9; outline: none; }
+.found span { color: #6b7280; white-space: nowrap; }
+.goes { margin-top: 48px; }
+.goes li .small { margin-top: 5px; }
+.goes h2 { margin-bottom: 4px; }
+.goes ol { list-style: none; margin: 22px 0 0; padding: 0; }
+.goes li { margin: 0 0 18px; }
+.goes .row { display: flex; justify-content: space-between; gap: 16px; }
+.goes .row span:last-child { color: #1F4E79; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.goes .bar { height: 8px; margin-top: 6px; background: #1F4E79; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="name" href="https://github.com/juliocezarcarneiro">Julio Carneiro</a>
+    <a class="gh" href="https://github.com/juliocezarcarneiro">View on GitHub</a>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A year of orders from a UK online gift shop</p>
+      <h1>What sells together</h1>
+      <p class="lede">Pick a product and see what customers put in the same order. A shop can use it on the product page, in the basket, or to decide what sits side by side on a shelf.</p>
+    </section>
+
+    <section class="pick">
+      <label for="q">Find a product</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Try teacup, lunch bag or bunting">
+      <ul class="found" id="found"></ul>
+    </section>
+
+    <section class="goes" id="goes" aria-live="polite"></section>
+
+    <section class="method">
+      <h2>Does it work?</h2>
+      <p>Pairs were learned from the orders before October 2011 and tested on 3,729 orders after. One product was hidden from each order, and the list had three guesses. It named the hidden product in 14.3% of the orders. Showing the three best sellers instead got 1.7%.</p>
+      <h2>How to read it</h2>
+      <p>The percentage is the share of orders with your product that also had the other one. Only pairs seen in at least 30 orders, and at least twice as often as chance would give, are listed. Orders with more than 50 different products are left out, because they are stock lists for another shop.</p>
+      <p>Many of the strongest pairs are the same item in another colour. That is a finding too: these customers collect sets.</p>
+      <p class="small">Data: Online Retail, UCI Machine Learning Repository, December 2010 to December 9, 2011.</p>
+    </section>
+  </main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+let all = [];
+const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+function find() {
+  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = words.length ? all.filter(p => words.every(w => p.n.toLowerCase().includes(w))).slice(0, 7) : [];
+  $('found').replaceChildren(...list.map(p => {
+    const li = make('li'), b = make('button');
+    b.type = 'button';
+    b.append(make('b', '', p.n), make('span', '', p.o.toLocaleString('en-CA') + ' orders'));
+    b.querySelector('b').style.fontWeight = 400;
+    b.onclick = () => show(p);
+    li.append(b);
+    return li;
+  }));
+  if (words.length && !list.length) $('found').append(Object.assign(make('li', '', 'No product with that name has a clear partner.'), { style: 'padding:11px 14px;color:#6b7280' }));
+}
+
+function show(p) {
+  $('q').value = ''; $('found').replaceChildren();
+  const ol = make('ol'), top = p.w[0][1];
+  p.w.forEach(([name, share, lift]) => {
+    const li = make('li'), row = make('div', 'row'), bar = make('div', 'bar');
+    row.append(make('span', '', name), make('span', '', share + '%'));
+    bar.style.width = share / top * 100 + '%';
+    li.append(row, bar, make('p', 'small', `${Math.round(lift)} times as often as chance`));
+    ol.append(li);
+  });
+  $('goes').replaceChildren(make('h2', '', p.n), make('p', 'small', 'Also in the same order'), ol);
+}
+
+$('q').addEventListener('input', find);
+fetch('products.json').then(r => r.json()).then(d => { all = d; show(d.find(p => p.n.startsWith('Regency Cakestand')) || d[0]); });
+</script>
+</body>
+</html>

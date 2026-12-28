@@ -27,21 +27,28 @@ All my work from the University of Toronto Data Analytics Bootcamp, in the order
 | Machine learning | [Loan Credit Risk Classification](machine-learning/bootcamp/credit-risk-classification) | Predicts healthy and high risk loans for a lender | scikit-learn, logistic regression |
 | Machine learning | [Nonprofit Funding Success Predictor](machine-learning/bootcamp/deep-learning-challenge) | Predicts which funding applications will succeed | TensorFlow, XGBoost |
 
+## Finished project
+
+| Project | What it answers | Tools |
+|---|---|---|
+| [What sells together](projects/online-retail-customers) | Which customers a gift shop should win back, and what to offer them next, from 542,000 rows of orders | Python, pandas |
+
 ## Work in progress
 
 | Project | What it answers | Status |
 |---|---|---|
-| [E-Commerce Customer Analytics](projects-in-progress/e-commerce-conversion-analytics) | Customer segments and products bought together in 500k+ retail transactions (RFM, market basket) | In progress |
 | [Automated Sales Reporting](projects-in-progress/automated-sales-reporting-system) | A daily sales briefing that builds itself as HTML, PDF and email | About 40% done |
-| [Employee Attrition Analysis](projects-in-progress/employee-attrition-analysis) | What drives employees to leave | Planned |
 
 ## How to run a project
 
-Each folder is self contained. Open its README, install the libraries it lists, then:
+One file lists the libraries for the whole repo:
 
 ```bash
+pip install -r requirements.txt
 jupyter notebook
 ```
+
+Three projects need one more large library each. They are at the end of `requirements.txt`, ready to switch on.
 
 Projects that call an API read keys from a local `api_keys.py`, which is never committed. Copy `api_keys.example.py` and add your own keys.
 
